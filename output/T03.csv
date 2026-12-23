@@ -1,0 +1,2 @@
+line,shipment_id,status,reason
+2,SHIPMENT-0001,REJECTED,weight exceeds vehicle_capacity

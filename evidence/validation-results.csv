@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Rows: 24; valid: 24; rejected: 0,Rows: 24; valid: 24; rejected: 0,Pass,evidence/T01.log
+T02,Missing or empty input,Rows: 1; valid: 0; rejected: 1; missing value,Rows: 1; valid: 0; rejected: 1; missing value,Pass,evidence/T02.log
+T03,Constraint violation,Rows: 1; valid: 0; rejected: 1; weight exceeds vehicle_capacity,Rows: 1; valid: 0; rejected: 1; weight exceeds vehicle_capacity,Pass,evidence/T03.log
+T04,Header only file,ERROR: no shipment records,ERROR: no shipment records,Pass,evidence/T04.log

@@ -1,0 +1,4 @@
+$ ./shipments data/synthetic-overweight.csv output/T03.csv
+Rows: 1, valid: 0, rejected: 1
+line,shipment_id,status,reason
+2,SHIPMENT-0001,REJECTED,weight exceeds vehicle_capacity

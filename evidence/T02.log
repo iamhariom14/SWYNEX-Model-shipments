@@ -1,0 +1,4 @@
+$ ./shipments data/synthetic-missing.csv output/T02.csv
+Rows: 1, valid: 0, rejected: 1
+line,shipment_id,status,reason
+2,SHIPMENT-0001,REJECTED,missing value
